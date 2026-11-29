@@ -1,5 +1,11 @@
 # ML cơ bản · Lab — Hiểu bản chất Machine Learning qua Công thức Sống
 
+## Học trực tiếp trên web
+
+🌐 **[Mở ML cơ bản · Interactive Lab](https://ml-coban-interactive-lab.vercel.app/)** — không cần cài đặt.
+
+Tiến độ hoàn thành chương và giao diện được lưu riêng trong trình duyệt hiện tại.
+
 Nền tảng web học tập tương tác bằng tiếng Việt được thiết kế bám sát toàn bộ hệ thống kiến thức của cuốn sách **"Machine Learning cơ bản"** và trang [machinelearningcoban.com](https://machinelearningcoban.com) của TS. Vũ Hữu Tiệp.
 
 Thay vì chỉ đọc văn bản tĩnh, mỗi chương học được cấu trúc xoay quanh **6 trụ cột sư phạm**:
